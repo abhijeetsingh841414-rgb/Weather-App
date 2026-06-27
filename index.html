@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search"
+    />
+  </head>
+  <body>
+    <main class="container">
+      <header class="input-container">
+        <input class="city-input" type="text" placeholder="search city" />
+        <button class="search-btn">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+      </header>
+
+
+      <section class="weather-info" style="display: ;">
+        <div class="location-data-container">
+          <div class="location">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3 class="country-text">Landan</h3>
+          </div>
+          <h4 class="current-date regular-txt">Thu, 25 june</h4>
+        </div>
+
+        <div class="weather-summary-container">
+            <img src="assets/weather/clouds.svg" alt="Weather-img" class="weather-summary-img>
+            <div class="weather-summary-info">
+                <h1 class="temp-txt">29 °C</h1>
+                <h3 class="condition-txt regular-txt">cloude</h3>
+            </div>
+        </div>
+
+        <div class="weather-conditions-container">
+            <div class="condition-item">
+                <i class="fa-solid fa-droplet"></i>
+                <div class="condition-info">
+                    <h5 class="regular-txt">Humidity</h5>
+                    <h5 class="humidity-value-txt">55%</h5>
+                </div>
+            </div>
+        <div class="condition-item">
+                <i class="fa-solid fa-wind"></i>
+                <div class="condition-info">
+                    <h5 class="regular-txt">Wind Speed</h5>
+                    <h5 class="wind-value-txt">2 km/h</h5>
+                </div>
+            </div>
+        </div>
+        </div> 
+      </section>
+
+      <section class="search-city section-message" style="display: none;">
+        <img src="assets/message/search-city.png" alt="image">
+
+              <div>
+                <h1>Search city</h1>
+                <h4 class="regular-txt">
+                  Find out the weather conditions of the city
+                </h4>
+              </div>
+      </section>
+      <section class="not-found section-message" style="display: none;">
+        <img src="assets/message/not-found.png" alt="image">
+
+              <div>
+                <h1>Search city</h1>
+                <h4 class="regular-txt">
+                  Find out the weather conditions of the city
+                </h4>
+              </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
